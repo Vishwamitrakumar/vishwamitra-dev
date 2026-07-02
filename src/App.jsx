@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import Loader from "./components/Loader";
 import Navbar from "./components/Navbar";
 import HeaderSection from "./components/HeaderSection";
 import AboutSection from "./components/AboutSection";
@@ -9,6 +11,20 @@ import Footer from "./components/Footer";
 import ScrollReveal from "./components/ScrollReveal";
 
 function App() {
+
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 1000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (loading) {
+    return <Loader />;
+  }
+
   return (
     <div className="bg-[#040816] overflow-x-hidden">
       <Navbar />
@@ -18,12 +34,12 @@ function App() {
       </section>
 
       <section id="about" className="scroll-mt-24">
-   
-          <AboutSection />
-       
+
+        <AboutSection />
+
       </section>
 
-      <section  className="scroll-mt-24">
+      <section className="scroll-mt-24">
         <ScrollReveal direction="right">
           <TechStack />
         </ScrollReveal>
