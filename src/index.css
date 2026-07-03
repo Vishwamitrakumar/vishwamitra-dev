@@ -78,3 +78,25 @@ body,
   width: 100%;
   overflow-x: hidden;
 }
+
+.logo {
+  width: 60px;
+  height: 60px;
+}
+
+@theme {
+  --animate-ripple: ripple 2.5s linear infinite;
+
+  @keyframes ripple {
+    0% {
+      transform: scale(0.5);
+      opacity: 1;
+    }
+
+    100% {
+      transform: scale(8);
+      opacity: 0;
+    }
+  }
+}
+
