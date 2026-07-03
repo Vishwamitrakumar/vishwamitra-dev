@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+.swiper-pagination {
+  margin-top: 20px !important;
+  position: relative !important;
+}
+
+.swiper-pagination-bullet {
+  background: #4b5563 !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #a855f7 !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0d172b;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
+}
+
+
+/* Chrome, Edge, Safari */
+.custom-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+/* Firefox */
+.custom-scrollba {
+  scrollbar-width: thin;
+  scrollbar-color: #a855f7 #1B2B47;
+}
+
+
+.custom-scrollba {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.custom-scrollba::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari */
+}
+
+
+
+.draw-logo path {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: drawV 2s ease forwards;
+}
+
+@keyframes drawV {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
